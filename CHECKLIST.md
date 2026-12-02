@@ -1,6 +1,6 @@
 # Vendor Risk Checklist for Community Banks and Credit Unions
 
-*Version 1.4 · November 2026 · Jailton de Andrade Raimundo · Tech Finance Advisor (techfinanceadvisor.com)*
+*Version 1.5 · December 2026 · Jailton de Andrade Raimundo · Tech Finance Advisor (techfinanceadvisor.com)*
 
 ## Why this checklist
 
@@ -34,7 +34,7 @@ This checklist turns the U.S. interagency third-party risk guidance (2023), the 
 
 - [ ] **6.** Is the level of oversight we plan proportionate to the potential harm?
 
-- [ ] **7.** Can customers who are blind, deaf or hard of hearing, or have speech disabilities complete key tasks with this service (open an account, pay, get support), including support channels beyond voice such as chat, text and relay services?
+- [ ] **7.** Can customers who are blind, deaf or hard of hearing, or have speech disabilities complete key tasks with this service (open an account, pay, get support), including support channels beyond voice such as chat, text and relay services, and support in the languages our customers use?
 
 ## 2. Due diligence and selection
 
@@ -44,9 +44,9 @@ This checklist turns the U.S. interagency third-party risk guidance (2023), the 
 
 - [ ] **10.** Which components of the product are at or near end of support, and what is the upgrade roadmap?
 
-- [ ] **11.** Is the provider financially stable enough to support us for the full contract term?
+- [ ] **11.** Is the provider financially stable enough to support us for the full contract term, and what happens to our service, data and pricing if it is acquired, merges or exits the market?
 
-- [ ] **12.** Which subcontractors (fourth parties) will handle our data, and where?
+- [ ] **12.** Which subcontractors (fourth parties) will handle our data, and where, and how does the provider oversee its own critical subcontractors (for example, its third-party risk program and whether its SOC 2 report covers them), since our audit rights usually do not reach them?
 
 - [ ] **13.** Can we talk to two or three peer institutions of similar size that use this provider?
 
@@ -54,7 +54,7 @@ This checklist turns the U.S. interagency third-party risk guidance (2023), the 
 
 ## 3. Contract
 
-- [ ] **15.** Does the contract state clearly that the institution owns its data, and can we export all of it, at any time, in a documented and usable format, at a defined cost?
+- [ ] **15.** Does the contract state clearly that the institution owns its data, limit how the provider may use or share it (including aggregated or de-identified data), and can we export all of it, at any time, in a documented and usable format, at a defined cost?
 
 - [ ] **16.** Are deconversion fees and exit assistance defined in advance, not left open?
 
@@ -62,7 +62,7 @@ This checklist turns the U.S. interagency third-party risk guidance (2023), the 
 
 - [ ] **18.** How fast must the provider notify us of a security incident or major outage?
 
-- [ ] **19.** Are pricing and billing clear enough that we can reconcile every invoice line to a service we receive, and is there a limit on back-billing (retroactive charges for items missing from prior invoices)?
+- [ ] **19.** Are pricing and billing clear enough that we can reconcile every invoice line to a service we receive, is there a limit on back-billing (retroactive charges for items missing from prior invoices), and, for usage-based or AI services, are unit prices (for example, per transaction, per token or compute) fixed or capped for the term, with advance notice before increases?
 
 - [ ] **20.** Can other providers integrate with the platform through documented APIs, without excessive fees or restrictions?
 
@@ -110,9 +110,9 @@ This checklist turns the U.S. interagency third-party risk guidance (2023), the 
 
 *Skip this section if the provider does not use AI or machine-learning models in the services we buy.*
 
-*Before you start: request written answers and available supporting evidence. If the provider cannot answer an important question, document the limitation, who accepts the resulting risk, and when the decision should be reconsidered.*
+*Before you start: request written answers and available supporting evidence. If the provider cannot answer an important question, document the limitation, who accepts the resulting risk, and when the decision should be reconsidered. Start with two gate questions: will the AI access customers' personal information, and will any of our data leave our control (including to the model supplier)? If the answer to either is yes, give the rest of this section higher priority.*
 
-*Also check internally: whether our own staff independently check that AI outputs are accurate and valid before relying on them in decisions or workflows, especially where the provider's disclosures or our contract leverage are limited.*
+*Also check internally: whether our own staff independently check that AI outputs are accurate and valid before relying on them in decisions or workflows, especially where the provider's disclosures or our contract leverage are limited, and whether the provider can show where the data that feeds the AI comes from and how it was transformed (data lineage).*
 
 - [ ] **38.** Does the provider use AI or machine-learning models in the service we buy, which decisions or outputs do they affect (for example, credit, fraud, customer service, monitoring), and can the system take actions, such as freezing an account, denying a transaction, changing a customer record or initiating a payment, without our staff approving each one?
 
@@ -124,7 +124,7 @@ This checklist turns the U.S. interagency third-party risk guidance (2023), the 
 
 - [ ] **42.** Will the provider notify us before a change that materially affects our service, customers or risk exposure (such as replacing the model or its supplier), as distinct from routine updates? If the AI becomes unavailable or produces unacceptable results, do we have a practical fallback or escalation process?
 
-*Why this section: the federal banking agencies' revised model risk guidance (OCC Bulletin 2026-13, April 17, 2026) applies to vendor and third-party products even when the bank has limited access to code, data or methodology; it does not cover generative or agentic AI and is directed mainly at institutions with significant model-risk exposure. GAO-25-107197 (May 19, 2025) found that AI in financial services can lead to biased lending decisions, data-quality issues and privacy concerns, and that NCUA cannot examine technology service providers. CFPB Circular 2022-03 confirms that creditors must give specific reasons for adverse action even when they use complex algorithms. These questions are practical due-diligence prompts, not specific regulatory mandates.*
+*Why this section: the federal banking agencies' revised model risk guidance (OCC Bulletin 2026-13, April 17, 2026) applies to vendor and third-party products even when the bank has limited access to code, data or methodology; it does not cover generative or agentic AI and is directed mainly at institutions with significant model-risk exposure. GAO-25-107197 (May 19, 2025) found that AI in financial services can lead to biased lending decisions, data-quality issues and privacy concerns, and that NCUA cannot examine technology service providers. Regulation B (12 CFR 1002.9) requires creditors to give applicants a statement of the specific reasons for adverse action, including when credit decisions rely on complex models. These questions are practical due-diligence prompts, not specific regulatory mandates.*
 
 *Acknowledgment: Section 7 reflects professional feedback from Neil P. Osnato (Founder, Persistence Analytics Group LLC). This acknowledgment is not an endorsement, regulatory certification or independent validation of the checklist.*
 
@@ -140,7 +140,9 @@ This checklist turns the U.S. interagency third-party risk guidance (2023), the 
 
 Version 1.2 incorporates suggestions from Neil P. Osnato, Founder, Persistence Analytics Group LLC, Decision Assurance™, on questions 4, 9, 31, 35 and 38 and on the "How to use it" section. Section 7 of version 1.3 (questions 46–50) also reflects his professional feedback. These are version 1.3 numbers; in version 1.4 the same questions, with unchanged wording, are 4, 8, 26, 29, 32 and 38–42 (see MAPPING.md).
 
-Version 1.4 thanks Jonathan Blair, MISM, MMSC, independent risk management practitioner, for professional feedback (not an endorsement) that shaped two additions: a risk appetite for outsourcing, now part of question 23 (Q28 in version 1.3), and an internal check on AI outputs in the introduction to section 7. The documented reason for each provider's risk level (question 24) reflects a point raised by a third-party risk management practitioner. Any remaining errors are the author's.
+Version 1.4 thanks Jonathan Blair, MISM, MMSC, independent risk management practitioner, for professional feedback (not an endorsement) that shaped two additions: a risk appetite for outsourcing, now part of question 23 (Q28 in version 1.3), and an internal check on AI outputs in the introduction to section 7. The documented reason for each provider's risk level (question 24) reflects a point raised by a third-party risk management practitioner.
+
+Version 1.5 thanks Isaak Lerner, CISSP, CISA, CISM, for professional feedback (not an endorsement) on overseeing a provider's own subcontractors (question 12). It also reflects suggestions from Bill Maurer (University of California, Irvine) on languages, data use and sharing, usage-based pricing and provider longevity (questions 7, 11, 15 and 19), from a community bank technology leader on two gate questions for AI (section 7), and from James Burke Frazier, credit union consultant, on data lineage (section 7). These acknowledgments are professional feedback, not endorsements. Any remaining errors are the author's.
 
 ## Disclaimer
 
@@ -164,11 +166,13 @@ This checklist is a free, non-binding operational aid based on public U.S. inter
 
 - U.S. Government Accountability Office, GAO-25-107197, Artificial Intelligence: Use and Oversight in Financial Services (May 19, 2025).
 
-- Consumer Financial Protection Bureau, Circular 2022-03, adverse action notification requirements and complex algorithms (May 2022).
+- Regulation B (Equal Credit Opportunity Act), 12 CFR 1002.9, notifications of action taken and statement of specific reasons: ecfr.gov/current/title-12/chapter-X/part-1002/section-1002.9
 
 ## Version history
 
 *Question numbers in each entry refer to that version's numbering.*
+
+- 1.5 (December 2026): replaced a withdrawn CFPB reference with Regulation B (12 CFR 1002.9); expanded questions 7, 11, 12, 15 and 19 and the section 7 notes, based on practitioner feedback. Question numbers unchanged from version 1.4.
 
 - 1.4 (November 2026): shortened from 50 to 42 questions by combining eight pairs of overlapping questions; added a risk appetite for outsourcing (question 23), a documented reason for each provider's risk level (question 24) and an internal check on AI outputs (section 7 introduction), based on practitioner feedback; renumbered the questions. The wording of the questions refined in versions 1.2 and 1.3 with practitioner feedback is unchanged. See MAPPING.md for the full version 1.3 → 1.4 table.
 

@@ -112,3 +112,7 @@ Version 1.4 (November 2026) shortened the checklist from 50 to 42 questions by c
 - Question 23 (v1.3 Q28) now also asks whether the board and senior management have set a practical risk appetite for outsourcing.
 - Question 24 (v1.3 Q29) now also asks for a documented reason for each provider's risk level.
 - The introduction to section 7 now asks the institution to check AI outputs internally before relying on them.
+
+## Version 1.5 (December 2026)
+
+No renumbering: version 1.5 keeps the 42 questions and the numbers of version 1.4. See CHANGELOG.md for the wording changes.

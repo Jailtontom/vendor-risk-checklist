@@ -28,7 +28,7 @@ Small institutions depend on a few technology providers, and one provider failur
 | [CHANGELOG.md](CHANGELOG.md) | Version history |
 | [CONTRIBUTING.md](CONTRIBUTING.md) | How to suggest a change |
 
-PDF version: [Vendor-Risk-Checklist-v1.4.pdf](Vendor-Risk-Checklist-v1.4.pdf). Earlier versions: [v1.3](Vendor-Risk-Checklist-v1.3.pdf) (50 questions), [v1.2](Vendor-Risk-Checklist-v1.2.pdf). Read online: https://techfinanceadvisor.com/vendor-risk-checklist
+PDF version: [Vendor-Risk-Checklist-v1.5.pdf](Vendor-Risk-Checklist-v1.5.pdf). Earlier versions: [v1.4](Vendor-Risk-Checklist-v1.4.pdf), [v1.3](Vendor-Risk-Checklist-v1.3.pdf) (50 questions), [v1.2](Vendor-Risk-Checklist-v1.2.pdf). Read online: https://techfinanceadvisor.com/vendor-risk-checklist
 
 ## How to use it
 
@@ -47,7 +47,7 @@ PDF version: [Vendor-Risk-Checklist-v1.4.pdf](Vendor-Risk-Checklist-v1.4.pdf). E
 - U.S. Department of Justice, Guidance on Web Accessibility and the ADA (March 2022).
 - Office of the Comptroller of the Currency, Bulletin 2026-13, revised model risk management guidance (April 17, 2026).
 - U.S. Government Accountability Office, GAO-25-107197, Artificial Intelligence: Use and Oversight in Financial Services (May 19, 2025).
-- Consumer Financial Protection Bureau, Circular 2022-03 (May 2022).
+- Regulation B (Equal Credit Opportunity Act), 12 CFR 1002.9, notifications of action taken and statement of specific reasons.
 
 ## Practitioner feedback
 
@@ -57,7 +57,7 @@ PDF version: [Vendor-Risk-Checklist-v1.4.pdf](Vendor-Risk-Checklist-v1.4.pdf). E
 
 ## Acknowledgments
 
-Version 1.2 incorporates suggestions from Neil P. Osnato, Founder, Persistence Analytics Group LLC, Decision Assurance™, on questions 4, 9, 31, 35 and 38 and on the "How to use it" section. Section 7 of version 1.3 (questions 46–50) also reflects his professional feedback; this acknowledgment is not an endorsement, regulatory certification or independent validation of the checklist. These are version 1.3 numbers; in version 1.4 the same questions, with unchanged wording, are 4, 8, 26, 29, 32 and 38–42 (see [MAPPING.md](MAPPING.md)). Version 1.4 thanks Jonathan Blair, MISM, MMSC, independent risk management practitioner, for professional feedback (not an endorsement) that shaped the risk-appetite part of question 23 and the internal AI check in section 7. Any remaining errors are the author's.
+Version 1.2 incorporates suggestions from Neil P. Osnato, Founder, Persistence Analytics Group LLC, Decision Assurance™, on questions 4, 9, 31, 35 and 38 and on the "How to use it" section. Section 7 of version 1.3 (questions 46–50) also reflects his professional feedback; this acknowledgment is not an endorsement, regulatory certification or independent validation of the checklist. These are version 1.3 numbers; in version 1.4 the same questions, with unchanged wording, are 4, 8, 26, 29, 32 and 38–42 (see [MAPPING.md](MAPPING.md)). Version 1.4 thanks Jonathan Blair, MISM, MMSC, independent risk management practitioner, for professional feedback (not an endorsement) that shaped the risk-appetite part of question 23 and the internal AI check in section 7. Version 1.5 thanks Isaak Lerner, CISSP, CISA, CISM (question 12), and reflects suggestions from Bill Maurer (University of California, Irvine; questions 7, 11, 15 and 19), a community bank technology leader (section 7 gate questions) and James Burke Frazier, credit union consultant (data lineage, section 7), all as professional feedback, not endorsements. Any remaining errors are the author's.
 
 ## Feedback
 

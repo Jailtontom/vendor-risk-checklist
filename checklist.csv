@@ -5,19 +5,19 @@
 4,Planning,"Does this service depend on other providers (cloud, data centers, telecommunications, subcontractors), and do any of our other critical providers depend on the same ones?",,,,4
 5,Planning,"Who inside the institution will own this relationship, and do they have the time, skills and training to manage it without depending on the provider's own staff?",,,,5 + 32
 6,Planning,Is the level of oversight we plan proportionate to the potential harm?,,,,7
-7,Planning,"Can customers who are blind, deaf or hard of hearing, or have speech disabilities complete key tasks with this service (open an account, pay, get support), including support channels beyond voice such as chat, text and relay services?",,,,8
+7,Planning,"Can customers who are blind, deaf or hard of hearing, or have speech disabilities complete key tasks with this service (open an account, pay, get support), including support channels beyond voice such as chat, text and relay services, and support in the languages our customers use?",,,,8
 8,Due diligence and selection,"Will the provider share recent independent security reports (for example, SOC 2 Type II) and penetration test summaries, and do the reports' scope, coverage period and exceptions actually cover the services we use?",,,,9
 9,Due diligence and selection,"How many security incidents and outages has the provider had in the last 24 months, and how were they handled?",,,,10
 10,Due diligence and selection,"Which components of the product are at or near end of support, and what is the upgrade roadmap?",,,,11
-11,Due diligence and selection,Is the provider financially stable enough to support us for the full contract term?,,,,12
-12,Due diligence and selection,"Which subcontractors (fourth parties) will handle our data, and where?",,,,13
+11,Due diligence and selection,"Is the provider financially stable enough to support us for the full contract term, and what happens to our service, data and pricing if it is acquired, merges or exits the market?",,,,12
+12,Due diligence and selection,"Which subcontractors (fourth parties) will handle our data, and where, and how does the provider oversee its own critical subcontractors (for example, its third-party risk program and whether its SOC 2 report covers them), since our audit rights usually do not reach them?",,,,13
 13,Due diligence and selection,Can we talk to two or three peer institutions of similar size that use this provider?,,,,14
 14,Due diligence and selection,"For customer-facing products, does the provider publish an Accessibility Conformance Report (VPAT/ACR) stating which WCAG version and level it meets (for example, WCAG 2.1 or 2.2 AA), and have the screens been tested with screen readers and keyboard-only navigation, ideally by people with disabilities?",,,,16 + 17
-15,Contract,"Does the contract state clearly that the institution owns its data, and can we export all of it, at any time, in a documented and usable format, at a defined cost?",,,,18 + 19
+15,Contract,"Does the contract state clearly that the institution owns its data, limit how the provider may use or share it (including aggregated or de-identified data), and can we export all of it, at any time, in a documented and usable format, at a defined cost?",,,,18 + 19
 16,Contract,"Are deconversion fees and exit assistance defined in advance, not left open?",,,,20
 17,Contract,"Are SLAs measurable (availability, response and recovery times) with consequences if missed?",,,,21
 18,Contract,How fast must the provider notify us of a security incident or major outage?,,,,22
-19,Contract,"Are pricing and billing clear enough that we can reconcile every invoice line to a service we receive, and is there a limit on back-billing (retroactive charges for items missing from prior invoices)?",,,,15 + 23
+19,Contract,"Are pricing and billing clear enough that we can reconcile every invoice line to a service we receive, is there a limit on back-billing (retroactive charges for items missing from prior invoices), and, for usage-based or AI services, are unit prices (for example, per transaction, per token or compute) fixed or capped for the term, with advance notice before increases?",,,,15 + 23
 20,Contract,"Can other providers integrate with the platform through documented APIs, without excessive fees or restrictions?",,,,24
 21,Contract,"Do we have audit rights, and will the provider cooperate with regulators?",,,,25
 22,Contract,"Does the contract require customer-facing products to meet a defined accessibility standard, with a deadline to fix accessibility defects, and are statements, notices and disclosures available in accessible formats (screen-reader-friendly documents, large print, captioned video)?",,,,26 + 27
