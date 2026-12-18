@@ -2,12 +2,15 @@
 
 *Question numbers in each entry refer to that version's numbering.*
 
+## 1.5.1 — December 2026
+- Errata: corrected the description of two acknowledged contributors. The section 7 gate questions came from a technology leader at a U.S. bank (described in 1.5 as "a community bank technology leader"); James Burke-Frazier works at Mahalo Banking, a digital banking provider for credit unions (described in 1.5 as "credit union consultant"). No question, number or source changed.
+
 ## 1.5 — December 2026
 - Replaced a withdrawn CFPB reference (Circular 2022-03, withdrawn May 2025) with Regulation B, 12 CFR 1002.9 (section 7 note and Sources).
 - Expanded question 7 (languages), 11 (acquisition, merger or exit), 12 (oversight of the provider's own subcontractors), 15 (limits on use and sharing of data, including aggregated or de-identified data) and 19 (unit prices for usage-based or AI services).
 - Section 7: two gate questions before the section and a data lineage check.
 - Question numbers unchanged from version 1.4 (42 questions). The wording of the questions refined with Neil P. Osnato (4, 8, 26, 29, 32, 38–42) and question 23 is unchanged.
-- Acknowledged professional feedback (not endorsement) from Isaak Lerner, Bill Maurer, a community bank technology leader and James Burke Frazier.
+- Acknowledged professional feedback (not endorsement) from Isaak Lerner, Bill Maurer, a U.S. bank technology leader and James Burke-Frazier.
 
 ## 1.4 — November 2026
 - Shortened the checklist from 50 to 42 questions by combining eight pairs of overlapping questions (v1.3: 3+6, 5+32, 16+17, 18+19, 15+23, 26+27, 40+41, 42+43). No topic was removed.

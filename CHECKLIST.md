@@ -1,6 +1,6 @@
 # Vendor Risk Checklist for Community Banks and Credit Unions
 
-*Version 1.5 · December 2026 · Jailton de Andrade Raimundo · Tech Finance Advisor (techfinanceadvisor.com)*
+*Version 1.5.1 · December 2026 · Jailton de Andrade Raimundo · Tech Finance Advisor (techfinanceadvisor.com)*
 
 ## Why this checklist
 
@@ -142,7 +142,7 @@ Version 1.2 incorporates suggestions from Neil P. Osnato, Founder, Persistence A
 
 Version 1.4 thanks Jonathan Blair, MISM, MMSC, independent risk management practitioner, for professional feedback (not an endorsement) that shaped two additions: a risk appetite for outsourcing, now part of question 23 (Q28 in version 1.3), and an internal check on AI outputs in the introduction to section 7. The documented reason for each provider's risk level (question 24) reflects a point raised by a third-party risk management practitioner.
 
-Version 1.5 thanks Isaak Lerner, CISSP, CISA, CISM, for professional feedback (not an endorsement) on overseeing a provider's own subcontractors (question 12). It also reflects suggestions from Bill Maurer (University of California, Irvine) on languages, data use and sharing, usage-based pricing and provider longevity (questions 7, 11, 15 and 19), from a community bank technology leader on two gate questions for AI (section 7), and from James Burke Frazier, credit union consultant, on data lineage (section 7). These acknowledgments are professional feedback, not endorsements. Any remaining errors are the author's.
+Version 1.5 thanks Isaak Lerner, CISSP, CISA, CISM, for professional feedback (not an endorsement) on overseeing a provider's own subcontractors (question 12). It also reflects suggestions from Bill Maurer (University of California, Irvine) on languages, data use and sharing, usage-based pricing and provider longevity (questions 7, 11, 15 and 19), from a U.S. bank technology leader on two gate questions for AI (section 7), and from James Burke-Frazier (Mahalo Banking, a digital banking provider for credit unions), on data lineage (section 7). These acknowledgments are professional feedback, not endorsements. Any remaining errors are the author's.
 
 ## Disclaimer
 
@@ -172,6 +172,7 @@ This checklist is a free, non-binding operational aid based on public U.S. inter
 
 *Question numbers in each entry refer to that version's numbering.*
 
+- 1.5.1 (December 2026): corrected the description of two acknowledged contributors (no change to any question).
 - 1.5 (December 2026): replaced a withdrawn CFPB reference with Regulation B (12 CFR 1002.9); expanded questions 7, 11, 12, 15 and 19 and the section 7 notes, based on practitioner feedback. Question numbers unchanged from version 1.4.
 
 - 1.4 (November 2026): shortened from 50 to 42 questions by combining eight pairs of overlapping questions; added a risk appetite for outsourcing (question 23), a documented reason for each provider's risk level (question 24) and an internal check on AI outputs (section 7 introduction), based on practitioner feedback; renumbered the questions. The wording of the questions refined in versions 1.2 and 1.3 with practitioner feedback is unchanged. See MAPPING.md for the full version 1.3 → 1.4 table.
