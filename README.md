@@ -1,5 +1,7 @@
 # Vendor Risk Checklist for Community Banks and Credit Unions
 
+New: Excel worksheet and Word questionnaire with the same 42 questions (see release v1.5.1). Used it? Tell us how: https://docs.google.com/forms/d/e/1FAIpQLSfYtl4PvCATTd-29cRy8rMN4DWkaSmKcpvDLNwauW6nK1btTQ/viewform
+
 A free, open checklist of **42 practical questions** to help community banks and credit unions select, contract, oversee and exit their technology providers (core processing, digital banking, payments).
 
 It turns the U.S. interagency third-party risk guidance into plain questions, organized by the six stages of a provider relationship, plus a section for providers that use AI:
