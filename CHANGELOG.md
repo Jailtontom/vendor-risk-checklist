@@ -3,6 +3,7 @@
 *Question numbers in each entry refer to that version's numbering.*
 
 ## 1.5.1 — December 2026
+- Added two working formats (Excel worksheet and Word questionnaire for providers) with the same 42 questions as version 1.5.1. No change to the questions.
 - Errata: corrected the description of two acknowledged contributors. The section 7 gate questions came from a technology leader at a U.S. bank (described in 1.5 as "a community bank technology leader"); James Burke-Frazier works at Mahalo Banking, a digital banking provider for credit unions (described in 1.5 as "credit union consultant"). No question, number or source changed.
 
 ## 1.5 — December 2026
